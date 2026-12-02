@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hola, soy Gabriel
 
-<!--
-**gabriel-300/gabriel-300** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Ingeniero en Informática de Posadas, Misiones (Argentina). Co-fundador y Tech Lead de [IDEIA](https://ideia.com.ar), consultora tecnológica para PyMEs.
 
-Here are some ideas to get you started:
+## Qué hago
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Automatización e integraciones:** n8n, APIs, ARCA/AFIP, Odoo.
+
+**ERP:** implementación y soporte técnico sobre Tango Gestión.
+
+**Sistemas a medida:** Next.js, React, TypeScript, Supabase, Cloudflare.
+
+**Desarrollo con agentes de código:** Claude Code y OpenCode.
+
+## Contacto
+
+LinkedIn: https://www.linkedin.com/in/lytwyngabriel/
+
+Mail: gabriel@ideia.com.ar
+
+Abierto a oportunidades remotas.
